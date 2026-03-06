@@ -1,0 +1,79 @@
+h1 { font-size: 65px;
+margin-bottom: 10px;
+}
+
+body {padding: 50px;}
+
+.p2 {margin-right: 50px;
+  text-align: right;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.p3 {
+  text-align: right;
+  display: inline-block;
+  font-weight: bold;
+}
+
+img { width: 60px;
+height: 60px;
+float: right;
+}
+
+p1 {font-size: 20px;
+margin-top: 20px;
+}
+
+#order { width: 90px;
+height: 30px;
+margin-top: 20px;
+}
+#logo { width: 50px;
+height: 50px;
+float: left;
+margin-right: 400px;
+}
+#div1 {
+  width: 825px;
+  height: 50px;
+  padding: 20px;
+  border-radius: 30px;
+  margin-bottom: 10px;
+}
+#div3 {
+  width: 400px;
+  height: 575px;
+  border-radius: 30px;
+  background-image: url('bite.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: inline-block;
+  margin-left: 50px;
+}
+#div2 {
+  width: 400px;
+  height: 500px;
+  border-radius: 30px;
+  
+  display: inline-block;
+}
+#div4 {
+  width: 850px;
+  height: 50px;
+  border-radius: 30px;
+  padding-top: 20px;
+}
+
+p4 {
+  font-size: 25px;
+  
+}
+.b {
+  border: none;
+  padding: 0px;
+  margin: 0px;
+  float: right;
+  background-color: inherit;
+}
